@@ -79,6 +79,7 @@ My DSA learning journey in Java
 | [0020-valid-parentheses](https://github.com/Tanishi17/java-dsa-journey/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Tanishi17/java-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/Tanishi17/java-dsa-journey/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/Tanishi17/java-dsa-journey/tree/master/0155-min-stack) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Tanishi17/java-dsa-journey/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Monotonic Stack
 |  |
@@ -111,6 +112,7 @@ My DSA learning journey in Java
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Tanishi17/java-dsa-journey/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/Tanishi17/java-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 ## Matrix
 |  |
