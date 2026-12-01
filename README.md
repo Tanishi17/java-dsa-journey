@@ -17,6 +17,7 @@ My DSA learning journey in Java
 | [0303-range-sum-query-immutable](https://github.com/Tanishi17/java-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/Tanishi17/java-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Tanishi17/java-dsa-journey/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/Tanishi17/java-dsa-journey/tree/master/0739-daily-temperatures) |
 | [1480-running-sum-of-1d-array](https://github.com/Tanishi17/java-dsa-journey/tree/master/1480-running-sum-of-1d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishi17/java-dsa-journey/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -82,11 +83,13 @@ My DSA learning journey in Java
 | [0143-reorder-list](https://github.com/Tanishi17/java-dsa-journey/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tanishi17/java-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Tanishi17/java-dsa-journey/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/Tanishi17/java-dsa-journey/tree/master/0739-daily-temperatures) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Tanishi17/java-dsa-journey/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Tanishi17/java-dsa-journey/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/Tanishi17/java-dsa-journey/tree/master/0739-daily-temperatures) |
 ## Hash Table
 |  |
 | ------- |
