@@ -15,6 +15,7 @@ My DSA learning journey in Java
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tanishi17/java-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/Tanishi17/java-dsa-journey/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Tanishi17/java-dsa-journey/tree/master/0303-range-sum-query-immutable) |
+| [0496-next-greater-element-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Tanishi17/java-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Tanishi17/java-dsa-journey/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Tanishi17/java-dsa-journey/tree/master/0739-daily-temperatures) |
@@ -83,12 +84,14 @@ My DSA learning journey in Java
 | [0143-reorder-list](https://github.com/Tanishi17/java-dsa-journey/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tanishi17/java-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Tanishi17/java-dsa-journey/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Tanishi17/java-dsa-journey/tree/master/0739-daily-temperatures) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Tanishi17/java-dsa-journey/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Tanishi17/java-dsa-journey/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Tanishi17/java-dsa-journey/tree/master/0739-daily-temperatures) |
 ## Hash Table
 |  |
@@ -98,6 +101,7 @@ My DSA learning journey in Java
 | [0141-linked-list-cycle](https://github.com/Tanishi17/java-dsa-journey/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Tanishi17/java-dsa-journey/tree/master/0202-happy-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Tanishi17/java-dsa-journey/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Tanishi17/java-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Tanishi17/java-dsa-journey/tree/master/0567-permutation-in-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
