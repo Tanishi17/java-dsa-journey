@@ -76,6 +76,7 @@ My DSA learning journey in Java
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Tanishi17/java-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tanishi17/java-dsa-journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Stack
 |  |
 | ------- |
@@ -167,6 +168,7 @@ My DSA learning journey in Java
 | [0102-binary-tree-level-order-traversal](https://github.com/Tanishi17/java-dsa-journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanishi17/java-dsa-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Tanishi17/java-dsa-journey/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -174,6 +176,7 @@ My DSA learning journey in Java
 | [0101-symmetric-tree](https://github.com/Tanishi17/java-dsa-journey/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanishi17/java-dsa-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Tanishi17/java-dsa-journey/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -189,6 +192,7 @@ My DSA learning journey in Java
 | [0102-binary-tree-level-order-traversal](https://github.com/Tanishi17/java-dsa-journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanishi17/java-dsa-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Tanishi17/java-dsa-journey/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Database
 |  |
 | ------- |
@@ -197,4 +201,8 @@ My DSA learning journey in Java
 | [0595-big-countries](https://github.com/Tanishi17/java-dsa-journey/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Tanishi17/java-dsa-journey/tree/master/1757-recyclable-and-low-fat-products) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
