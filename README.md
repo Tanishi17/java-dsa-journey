@@ -8,6 +8,7 @@ My DSA learning journey in Java
 | ------- |
 | [0011-container-with-most-water](https://github.com/Tanishi17/java-dsa-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0015-3sum) |
+| [0036-valid-sudoku](https://github.com/Tanishi17/java-dsa-journey/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Tanishi17/java-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/Tanishi17/java-dsa-journey/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tanishi17/java-dsa-journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -98,6 +99,7 @@ My DSA learning journey in Java
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tanishi17/java-dsa-journey/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0036-valid-sudoku](https://github.com/Tanishi17/java-dsa-journey/tree/master/0036-valid-sudoku) |
 | [0076-minimum-window-substring](https://github.com/Tanishi17/java-dsa-journey/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Tanishi17/java-dsa-journey/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Tanishi17/java-dsa-journey/tree/master/0202-happy-number) |
@@ -127,6 +129,7 @@ My DSA learning journey in Java
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Tanishi17/java-dsa-journey/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/Tanishi17/java-dsa-journey/tree/master/0074-search-a-2d-matrix) |
 ## Linked List
 |  |
