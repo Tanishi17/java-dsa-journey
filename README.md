@@ -22,6 +22,7 @@ My DSA learning journey in Java
 | [0560-subarray-sum-equals-k](https://github.com/Tanishi17/java-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Tanishi17/java-dsa-journey/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Tanishi17/java-dsa-journey/tree/master/0739-daily-temperatures) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tanishi17/java-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Tanishi17/java-dsa-journey/tree/master/1480-running-sum-of-1d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishi17/java-dsa-journey/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Tanishi17/java-dsa-journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -34,6 +35,7 @@ My DSA learning journey in Java
 | [0303-range-sum-query-immutable](https://github.com/Tanishi17/java-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/Tanishi17/java-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Tanishi17/java-dsa-journey/tree/master/0724-find-pivot-index) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tanishi17/java-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Tanishi17/java-dsa-journey/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
@@ -63,6 +65,7 @@ My DSA learning journey in Java
 | [0074-search-a-2d-matrix](https://github.com/Tanishi17/java-dsa-journey/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tanishi17/java-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tanishi17/java-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishi17/java-dsa-journey/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
@@ -123,6 +126,7 @@ My DSA learning journey in Java
 | [0209-minimum-size-subarray-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Tanishi17/java-dsa-journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Tanishi17/java-dsa-journey/tree/master/0567-permutation-in-string) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tanishi17/java-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 ## Bracket Sequences
 |  |
 | ------- |
