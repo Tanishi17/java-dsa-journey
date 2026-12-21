@@ -62,6 +62,7 @@ My DSA learning journey in Java
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Tanishi17/java-dsa-journey/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Tanishi17/java-dsa-journey/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tanishi17/java-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Tanishi17/java-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
@@ -163,6 +164,7 @@ My DSA learning journey in Java
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Tanishi17/java-dsa-journey/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tanishi17/java-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Tanishi17/java-dsa-journey/tree/master/0202-happy-number) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Tanishi17/java-dsa-journey/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -239,4 +241,8 @@ My DSA learning journey in Java
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Tanishi17/java-dsa-journey/tree/master/0347-top-k-frequent-elements) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Tanishi17/java-dsa-journey/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
